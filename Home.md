@@ -1,4 +1,3 @@
-side project - maybe relevant to moboco, maybe not.
 
 <table>
 <tr><th>jtag</th></tr>
@@ -18,4 +17,5 @@ side project - maybe relevant to moboco, maybe not.
 <tr><td></td></tr>
 <tr><td></td></tr>
 <tr> <td>GND</td> <td>6</td> <td>6</td> <td></td> <td>23</td> </tr>
+
 </table>
