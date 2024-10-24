@@ -7,7 +7,7 @@
 <tr> <td>RST</td> <td></td> <td></td> <td></td> </tr>
 
 <tr> <td>TCK</td> <td>25/22</td> <td>13/33</td> <td>13</td> <td></td> </tr>
-<tr> <td>RTCK</td> <td>23/16</td>  <td>6/31</td> <td></td> <td>24</td> </tr>
+<tr> <td>RTCK</td> <td>23/16</td>  <td>6/31</td> <td>24</td> <td></td> </tr>
 
 <tr> <td>TRST</td> <td>22/15</td> <td>na</td> <td>27</td> </tr>
 <tr> <td>TDO</td> <td>24/18</td> <td>5/29</td> <td>22</td> </tr>
