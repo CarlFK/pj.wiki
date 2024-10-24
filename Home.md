@@ -30,11 +30,11 @@ RUN header pins
 
 <tr><th>Pi model</th><th>RUN</th><th>PEN</th><th>Global EN</th></tr>
 
-<tr> <th>2 B</th> <td>1</td> <td>2</td>  </tr>
-<tr> <th>2 B+</th> <td>1</td> <td>2</td>  </tr>
 <tr> <th>Zero</th> <td>1</td> <td>2</td>  </tr>
-<tr> <th>3 A+</th> <td>2</td> <td>1</td>  </tr>
-<tr> <th>3 B+</th> <td>2</td> <td>1</td>  </tr>
+
+<tr> <th>2B / 2B+</th> <td>1</td> <td>2</td>  </tr>
+<tr> <th>3A+</th> <td>2</td> <td>1</td>  </tr>
+<tr> <th>3B+</th> <td>2</td> <td>1</td>  </tr>
 
 <tr> <th>4</th> <td>3</td> <td>2?</td> <td>1</td>  </tr>
 
