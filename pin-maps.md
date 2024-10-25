@@ -1,29 +1,18 @@
 Pin maps
 
-<table>
-<tr><th>jtag</th></tr>
-<tr><th>name</th><th>target pi Alt4</th><th>target pi Alt5</th><th>host pi</th><th>host pico</th></tr>
-<tr><th></th><th>gpio/pin</th><th>gpio/pin</th><th>gpio/pin</th><th>gpio/pin</th></tr>
-
-<tr> <td>RST</td> <td></td> <td></td> <td></td> </tr>
-
-<tr> <td>TCK</td> <td>25/22</td> <td>13/33</td> <td>13</td> <td></td> </tr>
-<tr> <td>RTCK</td> <td>23/16</td>  <td>6/31</td> <td>24</td> <td></td> </tr>
-
-<tr> <td>TRST</td> <td>22/15</td> <td>na</td> <td>27</td> </tr>
-<tr> <td>TDO</td> <td>24/18</td> <td>5/29</td> <td>22</td> </tr>
-<tr> <td>TDI</td> <td>26/37</td> <td>4/7</td> <td>21</td> </tr>
-<tr> <td>TMS</td> <td>27/13</td> <td>12/32</td> <td>25</td> </tr>
-
-<tr><td></td></tr>
-<tr><td></td></tr>
+* JTAG host is a pi Pico.
 
 
 
-<tr> <td>GND</td> <td>6</td> <td>6</td> <td></td> <td>23</td> </tr>
-
-</table>
-
+| name  | pi gpio | pi pin | pico pin | pico gpio |
+| ---  | --- | --- | --- | --- |
+| RST | | | | |
+| TCK | 25 | 22 | 11 | 8 |
+| RTCK | 23 | 16 | 15 | 11 |
+| TRST | 22 | 15 | 14 | 10 |
+| TDO | 24 | 18 | 12 | 9 |
+| TDI | 26 | 37 | 4 | 2 |
+| TMS | 27 | 13 | 16 | 12 |
 
 
 RUN header pins
