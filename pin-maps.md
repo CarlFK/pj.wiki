@@ -1,8 +1,6 @@
 Pin maps
 
-* JTAG host is a pi Pico.
-
-
+### JTAG host is a pi Pico.
 
 | name  | pi gpio | pi pin | pico pin | pico gpio |
 | ---  | --- | --- | --- | --- |
@@ -15,19 +13,28 @@ Pin maps
 | TMS | 27 | 13 | 16 | 12 |
 
 
-RUN header pins
-<table>
+### The pin 1 5v line on the Pico will also power the Pi via pins 2,4. or can be disables and powered from a header.
 
-<tr><th>Pi model</th><th>RUN</th><th>PEN</th><th>Global EN</th></tr>
+| name  | Pi | Pico |  
+| ---  | --- | --- |  
+| +5v | 2,4 | 40 |
 
-<tr> <th>Zero</th> <td>1</td> <td>2</td>  </tr>
 
-<tr> <th>2B / 2B+</th> <td>1</td> <td>2</td>  </tr>
-<tr> <th>3A+</th> <td>2</td> <td>1</td>  </tr>
-<tr> <th>3B+</th> <td>2</td> <td>1</td>  </tr>
+### The pi can be reset using its RUN pin which is hooked to the pico pin 26 - GPIO 20
 
-<tr> <th>4</th> <td>3</td> <td>2?</td> <td>1</td>  </tr>
+| name  | Pi |  
+| ---  | --- |  
+| Zero | 1 |  
+| 2B | 1 |  
+| 3A+ | 2 |  
+| 3B+ | 2 |  
+| 4 | 3 |  
 
-<tr> <th></th> <td></td> <td></td>  </tr>
+### the pico's tx/rx is hooked to the Pi's tx/rx.
 
-</table>
+| | Pi | Pico | |
+| ---| --- | --- | --- |
+| TX | 8 | 2 | RX |
+| RX | 10 | 1 | TX |
+
+the pico's pin 30 RUN has a button.  and a header.
