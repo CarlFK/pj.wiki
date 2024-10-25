@@ -22,7 +22,9 @@ Pico pin 40 5v line will power the Pi pins 2,4. It can be disables and powered f
 
 
  # Reset
-The pi can be reset using its RUN pin which is hooked to the pico pin 26 - GPIO 20
+The pi can be reset using its RUN pin which is hooked to the pico pin 26 - GPIO 20.
+There is also a button and header.
+
 
 | name  | Pi |  
 | ---  | --- |  
@@ -41,5 +43,24 @@ Pico tx/rx to Pi rx/tx.
 | ---| --- | --- | --- |
 | TX | 8 | 2 | RX |
 | RX | 10 | 1 | TX |
+
+
+# Beacon
+| Pico | |
+| ---| --- | --- | --- |
+| LED 1 | 23 | 
+| RX | 10 | 1 | TX |
+
+# gpio bus 
+
+
+| name  | pi gpio | pi pin | pico pin | pico gpio |
+| ---  | --- | --- | --- | --- |
+| 1 | 9 | 21 | 10 | 7 |
+| 2 | 11 | 23 | 9 | 6 |
+| 3 | 0 | 27 | 7 | 5 |
+| 4 | 5 | 29 | 6 | 4 | 
+| 5 | 6 | 31 | 5 | 3 |
+
 
 
