@@ -1,6 +1,5 @@
-Pin maps
 
-### JTAG host is a pi Pico.
+# JTAG 
 
 | name  | pi gpio | pi pin | pico pin | pico gpio |
 | ---  | --- | --- | --- | --- |
@@ -13,14 +12,17 @@ Pin maps
 | TMS | 27 | 13 | 16 | 12 |
 
 
-### The pin 1 5v line on the Pico will also power the Pi via pins 2,4. or can be disables and powered from a header.
+# Power  
+Pico pin 40 5v line will power the Pi pins 2,4. It can be disables and powered from a header.
 
-| name  | Pi | Pico |  
+
+| name  | Pico | Pi |  
 | ---  | --- | --- |  
-| +5v | 2,4 | 40 |
+| +5v | 40 | 2,4 |
 
 
-### The pi can be reset using its RUN pin which is hooked to the pico pin 26 - GPIO 20
+ # Reset
+The pi can be reset using its RUN pin which is hooked to the pico pin 26 - GPIO 20
 
 | name  | Pi |  
 | ---  | --- |  
@@ -30,11 +32,14 @@ Pin maps
 | 3B+ | 2 |  
 | 4 | 3 |  
 
-### the pico's tx/rx is hooked to the Pi's tx/rx.
+The pico's pin 30 RUN has a button and a header.  There is no provision to remotely reset the pico.
+
+# UART
+Pico tx/rx to Pi rx/tx.
 
 | | Pi | Pico | |
 | ---| --- | --- | --- |
 | TX | 8 | 2 | RX |
 | RX | 10 | 1 | TX |
 
-the pico's pin 30 RUN has a button.  and a header.
+
