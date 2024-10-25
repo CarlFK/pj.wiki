@@ -45,11 +45,11 @@ Pico tx/rx to Pi rx/tx.
 | RX | 10 | 1 | TX |
 
 
-# Beacon
-| Pico | |
-| ---| --- | --- | --- |
-| LED 1 | 23 | 
-| RX | 10 | 1 | TX |
+# Beacon 
+| LED | pico pin | pico gpio |
+| ---| --- | --- |
+| LED 1 | 29 | 22 | 
+
 
 # gpio bus 
 
