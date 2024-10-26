@@ -1,14 +1,14 @@
 
 # JTAG 
 
-| name  | pi gpio | pi pin | pico pin | pico gpio |
+| name| pi gpio | pi pin | pico pin | pico gpio |
 | ---  | --- | --- | --- | --- |
-| TRST | 22 | 15 | 14 | 10 |
 | RTCK | 23 | 16 | 15 | 11 |
+| TRST | 22 | 15 | 14 | 10 |
 | TDO | 24 | 18 | 12 | 9 |
-| TCK | 25 | 22 | 11 | 8 |
-| TDI | 26 | 37 | 10 | 34 |
-| TMS | 27 | 13 | 9 | 12 |
+| TMS | 27 | 13 | 11 | 8 |
+| TCK | 25 | 22 | 10 | 7 |
+| TDI | 26 | 37 | 9 | 6 |
 | RST | | | | |
 
 
