@@ -3,13 +3,18 @@
 
 | name  | pi gpio | pi pin | pico pin | pico gpio |
 | ---  | --- | --- | --- | --- |
-| RST | | | | |
-| TCK | 25 | 22 | 11 | 8 |
-| RTCK | 23 | 16 | 15 | 11 |
+
 | TRST | 22 | 15 | 14 | 10 |
+| RTCK | 23 | 16 | 15 | 11 |
+
 | TDO | 24 | 18 | 12 | 9 |
-| TDI | 26 | 37 | 4 | 2 |
-| TMS | 27 | 13 | 16 | 12 |
+
+| TCK | 25 | 22 | 11 | 8 |
+| TDI | 26 | 37 | 10 | 34 |
+| TMS | 27 | 13 | 9 | 12 |
+
+
+| RST | | | | |
 
 
 # Power  
@@ -31,7 +36,7 @@ There is also a button and header.
 | Zero | 1 |  
 | 2B | 1 |  
 | 3A+ | 2 |  
-| 3B+ | 2 |  
+| 3B+ | 1 |  
 | 4 | 3 |  
 
 The pico's pin 30 RUN has a button and a header.  There is no provision to remotely reset the pico.
