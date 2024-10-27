@@ -25,6 +25,7 @@ Pico pin 40 5v line will power the Pi pins 2,4. It can be disables and powered f
 The pi can be reset using its RUN pin which is hooked to the pico pin 26 - GPIO 20.
 There is also a button and header.
 
+Each family of Pi has its pin 30 in a different place.  and the 3A+ used pin 2 of the header.
 
 | name  | Pi |  
 | ---  | --- |  
@@ -51,14 +52,4 @@ Pico tx/rx to Pi rx/tx.
 | LED 1 | 29 | 22 | 
 
 
-# gpio bus 
-
-
-| name  | pi gpio | pi pin | pico pin | pico gpio |
-| ---  | --- | --- | --- | --- |
-| b1 | 6 | 31 | 5 | 3 |
-| b2 | 5 | 29 | 6 | 4 | 
-| b3 | 0 | 27 | 7 | 5 |
-| b4 | 11 | 23 | 9 | 6 |
-| b5 | 9 | 21 | 10 | 7 |
 
