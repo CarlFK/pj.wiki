@@ -40,16 +40,20 @@ The pico's pin 30 RUN has a button and a header.  There is no provision to remot
 # UART
 Pico tx/rx to Pi rx/tx.
 
-| | Pi | Pico | |
-| ---| --- | --- | --- |
-| TX | 8 | 2 | RX |
-| RX | 10 | 1 | TX |
-
+| name| pi gpio | pi pin | pico pin | pico gpio |
+| ---  | --- | --- | --- | --- |
+pico TX | BCM15_RXD | 10 | 1 | GPIO0
+pico RX | BCM14_TXD | 8 | 2 | GPIO1
 
 # Beacon 
+
 | LED | pico pin | pico gpio |
 | ---| --- | --- |
 | LED 1 | 29 | 22 | 
 
+# little bus for whatever
 
-
+| name| pi gpio | pi pin | pico pin | pico gpio |
+| ---  | --- | --- | --- | --- |
+x1 | BCM4_GPCLK0 | 7 | 16 | GPIO12
+x2 | BCM3_SCL | 5 | 17 | GPIO13
