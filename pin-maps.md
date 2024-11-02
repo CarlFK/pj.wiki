@@ -25,7 +25,7 @@ Pico pin 40 5v line will power the Pi pins 2,4. It can be disables and powered f
 The pi can be reset using its RUN pin 
 https://www.raspberrypi.com/documentation/computers/raspberry-pi.html
 
-Pi's RUN (in various locations) is hooked to the pico pin 26 - GPIO 20.
+Pi's RUN (in various locations) is hooked to the pico pin 25 - GPIO 19.
 There is also a button and header.
 
 Each family of Pi has its pin 30 in a different place.  and the 3A+ used pin 2 of the header.
