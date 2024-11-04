@@ -6,20 +6,24 @@
 1x2 or 3 pins - pi run header (optional) 
 2x2 pins - reset header hat
 2 buttons - reset 
-led
-4.7k resistor 
+1x led
+1x 4.7k resistor 
 ```
 ```
-4 pin debug pico
-2x 2 pin reset headers 
-2x buttons?
+4 pin into left over 19 pin socket, pico, solder.
 
-2x20 pin pico headers into hat
-header+socket in RUN holes all but 3A+
-40 pin socket 
-
-reset buttons / headers
-pico to headers
+jig: spare board face down
+40 pin pico headers, short pins into spare board.
+4 donuts on jig pins
+flux pads on board
+board on pins - long pins exposed, solder.
+pull boards and donuts off.  save the donuts.
+```
+```
+jig: 4x 2/3 sockets in jig (skip a+ for now, bad location.) solder.
+jig: 2x 20 pin hat socket, solder.
+pico on pins, solder.
+2x 2 pin reset headers, long into jig, 2x buttons into board, board on jig, solder.
 ```
 
 
