@@ -15,7 +15,6 @@
 jig: spare board face down
 40 pin pico headers, short pins into spare board.
 4 donuts on jig pins
-flux pads on board
 board on pins - long pins exposed, solder.
 pull boards and donuts off.  save the donuts.
 ```
