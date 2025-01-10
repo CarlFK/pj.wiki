@@ -1,6 +1,9 @@
 ```
+Pico:
 4 pin 90 - pico debug
 2x40 male - pico
+
+hat:
 2x40 socket - pi hat
 3x2 socket - pi run hat
 1x2 or 3 pins - pi run header (optional) 
@@ -8,6 +11,9 @@
 2 buttons - reset 
 1x led
 1x 4.7k resistor 
+
+1 x pull up for RUN
+3pin header for jumpers
 ```
 ```
 4 pin into left over 19 pin socket, pico, solder.
