@@ -5,3 +5,5 @@
 * The pi can be reset using its RUN pin which is hooked to the pico 
 * the pico's tx/rx is hooked to the Pi's tx/rx.
 * the pico's RUN has a button.
+
+* [kicanvas.org](https://kicanvas.org/?repo=https%3A%2F%2Fgithub.com%2FCarlFK%2Fpj%2Fblob%2Fmain%2Fproject%2Fpj.kicad_pro)
